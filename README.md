@@ -2,7 +2,6 @@
 
 Turn screenshots into 3D device mockups, right in your browser.
 
-![Preview](docs/preview.jpg)
 
 ## Features
 
