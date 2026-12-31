@@ -22,7 +22,3 @@ Turn screenshots into 3D device mockups, right in your browser.
 ## Run locally
 
 Open `index.html` in a modern browser. No install needed.
-
-## License
-
-[MIT](LICENSE)
